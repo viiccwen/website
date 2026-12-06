@@ -44,13 +44,6 @@ export const experience = [
     points: [],
   },
   {
-    company: 'Aura Genesis',
-    role: 'Software Engineer',
-    period: 'Mar 2026 — Oct 2026',
-    logo: '/aura-genesis.svg',
-    points: [],
-  },
-  {
     company: 'Taiwan Mobile',
     role: 'Software Engineer Intern',
     period: 'Mar 2026 — Jul 2026',
@@ -58,13 +51,6 @@ export const experience = [
     href: 'https://www.taiwanmobile.com/',
     points: [],
   },
-  {
-    company: 'Fantasy X Games',
-    role: 'Software Engineer',
-    period: 'Jul 2025 — Feb 2026',
-    logo: '/fxgames.png',
-    points: [],
-  }
 ] satisfies readonly ExperienceItem[]
 
 export const education: readonly EducationItem[] = [
