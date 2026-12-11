@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2025-2026-internship-journey",
+    "locale": "zh-tw",
+    "title": "2025–2026 年實習求職歷程",
+    "excerpt": "",
+    "date": "2026-12-11",
+    "category": "筆記",
+    "featured": false,
+    "tags": [],
+    "readingTime": "2 分鐘閱讀",
+    "image": "/microsoft.webp"
+  },
+  {
     "slug": "ai-infrastructure-day-11-future-object-reference",
     "locale": "zh-tw",
     "title": "模型之外：Future 與 Object Reference：非同步運算如何運作？",
