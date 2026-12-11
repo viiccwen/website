@@ -3,7 +3,7 @@ title: "2025–2026 年實習求職歷程"
 published: 2026-12-11
 description: ""
 image: "/microsoft.webp"
-tags: []
+tags: ["internship", "interview"]
 category: "筆記"
 draft: false
 lang: "zh-tw"

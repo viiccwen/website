@@ -1,13 +1,31 @@
 [
   {
     "slug": "2025-2026-internship-journey",
+    "locale": "en",
+    "title": "My 2025-2026 Internship Application Journey",
+    "excerpt": "",
+    "date": "2026-12-11",
+    "category": "Notes",
+    "featured": false,
+    "tags": [
+      "internship",
+      "interview"
+    ],
+    "readingTime": "4 min read",
+    "image": "/microsoft.webp"
+  },
+  {
+    "slug": "2025-2026-internship-journey",
     "locale": "zh-tw",
     "title": "2025–2026 年實習求職歷程",
     "excerpt": "",
     "date": "2026-12-11",
     "category": "筆記",
     "featured": false,
-    "tags": [],
+    "tags": [
+      "internship",
+      "interview"
+    ],
     "readingTime": "2 分鐘閱讀",
     "image": "/microsoft.webp"
   },
