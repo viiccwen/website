@@ -15,17 +15,17 @@ From February to June this year, I looked for summer internships. I applied to q
 
 ## Application Overview
 
-The companies I applied to included Futurenest, Taiwan Mobile, PicCollage, the Microsoft Taiwan internship program, Synology, IBM, Acer, LINE, LITEON's LIGHT SEEKER program, Appier, Dell, HPE, and others.
+The companies I applied to included Futurenest, Taiwan Mobile, PicCollage, Microsoft, Synology, IBM, Acer, LINE, LITEON's LIGHT SEEKER program, Appier, Dell, HPE, and others.
 
 I made it to interviews with Taiwan Mobile, Futurenest, PicCollage, and Microsoft. I took online assessments (OAs) for IBM and Acer but did not pass. Most of the other companies sent rejection emails without inviting me to the next stage.
 
-## Futurenest | Backend Intern
+## Futurenest | Software Intern
 
 The company originally scheduled two online interview rounds, but the second was later canceled.
 
 The first round focused on my resume, with the interviewer digging into projects I had worked on. Toward the end, they also asked which of their products I would like to work on if I joined, giving me two options to choose from.
 
-## Taiwan Mobile
+## Taiwan Mobile | Software Intern
 
 Taiwan Mobile had just one interview round. Since a manager had recommended me, the interview felt more like a conversation.
 
@@ -41,7 +41,7 @@ The interviewers dug very deeply into my projects, so it was important to know e
 
 For the team interview, they gave me a take-home assignment to implement, then asked me to walk them through my solution and explain the difficulties I had encountered. Unfortunately, I was quite busy at the time. My implementation was not complete enough, and I was not familiar enough with it to answer their questions as well as I would have liked. I did not pass.
 
-## Microsoft Taiwan Internship Program | CSU
+## Microsoft | RD Intern
 
 Microsoft's interview process had three rounds.
 
