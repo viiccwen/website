@@ -1,5 +1,35 @@
 [
   {
+    "slug": "line-2027-tech-fresh-internship-interview",
+    "locale": "en",
+    "title": "LINE 2027 TECH FRESH Internship Interview Experience",
+    "excerpt": "",
+    "date": "2026-12-22",
+    "category": "Notes",
+    "featured": false,
+    "tags": [
+      "internship",
+      "interview"
+    ],
+    "readingTime": "4 min read",
+    "image": "/techfresh.png"
+  },
+  {
+    "slug": "line-2027-tech-fresh-internship-interview",
+    "locale": "zh-tw",
+    "title": "LINE 2027 TECH FRESH 實習面試心得",
+    "excerpt": "",
+    "date": "2026-12-22",
+    "category": "筆記",
+    "featured": false,
+    "tags": [
+      "internship",
+      "interview"
+    ],
+    "readingTime": "2 分鐘閱讀",
+    "image": "/techfresh.png"
+  },
+  {
     "slug": "2025-2026-internship-journey",
     "locale": "en",
     "title": "My 2025-2026 Internship Application Journey",
