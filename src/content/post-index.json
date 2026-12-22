@@ -1459,36 +1459,6 @@
     "image": "/posts/google-developer-groups-on-campus-apply/google-developer-groups-on-campus-apply.jpg"
   },
   {
-    "slug": "zeabur-deployment-tutorial",
-    "locale": "en",
-    "title": "Zeabur Cloud Deployment Platform: The One-Click Deployment Tool for the Lazy at Heart",
-    "excerpt": "",
-    "date": "2025-01-21",
-    "category": "Tools",
-    "featured": false,
-    "tags": [
-      "Zeabur",
-      "Deployment"
-    ],
-    "readingTime": "3 min read",
-    "image": "/posts/zeabur-deployment-tutorial.png"
-  },
-  {
-    "slug": "zeabur-deployment-tutorial",
-    "locale": "zh-tw",
-    "title": "Zeabur 雲端部署平台：懶人最愛的一鍵部署利器",
-    "excerpt": "",
-    "date": "2025-01-21",
-    "category": "工具",
-    "featured": false,
-    "tags": [
-      "Zeabur",
-      "Deployment"
-    ],
-    "readingTime": "2 分鐘閱讀",
-    "image": "/posts/zeabur-deployment-tutorial.png"
-  },
-  {
     "slug": "gdsc-2024-17-interaction",
     "locale": "en",
     "title": "2024 17-School GDSC Joint Technical Exchange Event",
