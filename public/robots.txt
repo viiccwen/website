@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vicwen.app/sitemap.xml
+Sitemap: https://vicwen.com/sitemap.xml

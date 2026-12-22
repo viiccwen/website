@@ -8,7 +8,7 @@ import matter from 'gray-matter'
 const repoRoot = process.cwd()
 const contentRoot = path.join(repoRoot, 'src/content/posts')
 const distRoot = path.join(repoRoot, 'dist')
-const siteUrl = (process.env.SITE_URL ?? 'https://vicwen.app').replace(/\/$/, '')
+const siteUrl = (process.env.SITE_URL ?? 'https://vicwen.com').replace(/\/$/, '')
 const locales = ['en', 'zh-tw']
 const defaultLocale = 'en'
 
