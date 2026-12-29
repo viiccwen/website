@@ -68,5 +68,3 @@ lang: "zh-tw"
 ## 結語
 
 〈得到平靜〉之後，現場播了團員親手繪製實體 EP 封面的影片，最後用〈水往上流〉收尾。
-
-![在 Legacy Taipei 外拿著「得到平靜」毛巾](/posts/shangshan-monad-ep-release-show/towel.jpg "width=auto")
