@@ -2,6 +2,13 @@ import type { Honor } from './types'
 
 export const honors = [
   {
+    title: 'First Place',
+    subtitle: 'NTUST CSIE Special Project Competition',
+    period: 'Dec 2026',
+    logo: '/ntust-csie.png',
+    href: 'https://arxiv.org/abs/2608.22399',
+  },
+  {
     title: 'Beyond the Model: 30 Days to Understand AI Infrastructure',
     subtitle: '2026 iThome Ironman Challenge',
     period: 'Aug 2026',
