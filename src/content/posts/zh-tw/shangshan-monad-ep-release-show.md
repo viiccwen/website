@@ -70,9 +70,3 @@ lang: "zh-tw"
 〈得到平靜〉之後，現場播了團員親手繪製實體 EP 封面的影片，最後用〈水往上流〉收尾。
 
 ![在 Legacy Taipei 外拿著「得到平靜」毛巾](/posts/shangshan-monad-ep-release-show/towel.jpg)
-
-*得到平靜*
-
-從浪人祭的一首〈山文山〉，到站在前排聽完整場專場，很慶幸那天有人守在數據機前面。
-
-標題圖片來源：partystar.media
