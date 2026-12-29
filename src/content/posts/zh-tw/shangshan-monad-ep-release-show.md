@@ -17,8 +17,6 @@ lang: "zh-tw"
 
 ![三個人各拿一張上山《如夢石》發片專場的票](/posts/shangshan-monad-ep-release-show/tickets.jpg "width=auto")
 
-*三張連號的票*
-
 ## 認識上山
 
 會認識上山是因為浪人祭。當時在現場聽到〈山文山〉，彷彿打開新世界的大門，那種後搖滾的強烈情緒張力深深吸引了我。
@@ -29,13 +27,9 @@ lang: "zh-tw"
 
 ![布幕上投影著石頭形狀的黑白圖騰](/posts/shangshan-monad-ep-release-show/curtain.jpg "width=auto")
 
-*布幕上的石頭圖騰*
-
 託那張票的福，我們站在很前排的位置，前面也沒什麼山人擋住。
 
 ![舞台逆光下，吉他手仰頭的剪影](/posts/shangshan-monad-ep-release-show/stage.jpg "width=auto")
-
-*前排視角（好吧，還是有一點山人）*
 
 演出大約從 19:45 到 21:43，將近兩個小時。除了 EP 裡的歌，也唱了幾首還沒發表的新歌。主唱林皙唱到其中的〈厭其〉時落淚，緩了一下才繼續。
 
