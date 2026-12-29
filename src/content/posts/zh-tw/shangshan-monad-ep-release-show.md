@@ -15,7 +15,7 @@ lang: "zh-tw"
 
 我們總共三個人一起搶票，我跟其中一位朋友都沒搶到，只有守在數據機前面的那位成功了（果然物理距離還是有差），而且序號是 141 到 143，非常幸運。
 
-![三個人各拿一張上山《如夢石》發片專場的票](/posts/shangshan-monad-ep-release-show/tickets.jpg)
+![三個人各拿一張上山《如夢石》發片專場的票](/posts/shangshan-monad-ep-release-show/tickets.jpg "width=auto")
 
 *三張連號的票*
 
@@ -27,13 +27,13 @@ lang: "zh-tw"
 
 當天只有 9 度，大家都包得跟肉粽一樣。
 
-![布幕上投影著石頭形狀的黑白圖騰](/posts/shangshan-monad-ep-release-show/curtain.jpg)
+![布幕上投影著石頭形狀的黑白圖騰](/posts/shangshan-monad-ep-release-show/curtain.jpg "width=auto")
 
 *布幕上的石頭圖騰*
 
 託那張票的福，我們站在很前排的位置，前面也沒什麼山人擋住。
 
-![舞台逆光下，吉他手仰頭的剪影](/posts/shangshan-monad-ep-release-show/stage.jpg)
+![舞台逆光下，吉他手仰頭的剪影](/posts/shangshan-monad-ep-release-show/stage.jpg "width=auto")
 
 *前排視角（好吧，還是有一點山人）*
 
@@ -69,4 +69,4 @@ lang: "zh-tw"
 
 〈得到平靜〉之後，現場播了團員親手繪製實體 EP 封面的影片，最後用〈水往上流〉收尾。
 
-![在 Legacy Taipei 外拿著「得到平靜」毛巾](/posts/shangshan-monad-ep-release-show/towel.jpg)
+![在 Legacy Taipei 外拿著「得到平靜」毛巾](/posts/shangshan-monad-ep-release-show/towel.jpg "width=auto")
