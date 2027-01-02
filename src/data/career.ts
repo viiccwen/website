@@ -19,7 +19,7 @@ export const experience = [
   },
   {
     company: 'Microsoft',
-    role: 'Research and Development Intern',
+    role: 'Software Engineer Intern',
     period: 'Jul 2026 — Present',
     logo: '/microsoft.jpg',
     href: 'https://www.microsoft.com/',
