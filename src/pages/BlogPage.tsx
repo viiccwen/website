@@ -56,8 +56,6 @@ export function BlogPage({ locale, onNavigate }: { locale: Locale; onNavigate: (
         </button>
         <h1 className="mt-5 text-5xl font-black uppercase leading-[0.88] tracking-[-0.08em] text-zinc-50 sm:text-7xl" data-reveal style={revealStyle(2, 40)}>
           {t.blogTitleTop}
-          <br />
-          {t.blogTitleBottom}
         </h1>
       </section>
 
