@@ -2,14 +2,6 @@ import type { Publication } from './types'
 
 export const publications = [
   {
-    title: 'Do Time-Series Foundation Models Pay Off for Industrial Monitoring? A Cost-Aware Empirical Study',
-    authors: 'Guan-Hua Wen, Kuan-Yu Chen',
-    venue: 'Chitose International Forum on Science & Technology 2026',
-    logo: '/cif-logo.png',
-    logoAlt: 'Chitose International Forum logo',
-    href: 'https://arxiv.org/abs/2608.22968',
-  },
-  {
     title: 'Dual-Scale State-Space Modeling with Speaker-Wise Dynamic CRF for Speech Emotion Recognition in Conversation',
     authors: 'Guan-Hua Wen, Hou-Chiang Tseng, Kuan-Yu Chen',
     venue: '2027 IEEE International Conference on Acoustics, Speech, and Signal Processing (under review)',
@@ -24,5 +16,13 @@ export const publications = [
     logo: '/arxiv-logo.png',
     logoAlt: 'arXiv logo',
     href: 'http://arxiv.org/abs/2609.13857',
+  },
+  {
+    title: 'Do Time-Series Foundation Models Pay Off for Industrial Monitoring? A Cost-Aware Empirical Study',
+    authors: 'Guan-Hua Wen, Kuan-Yu Chen',
+    venue: 'Chitose International Forum on Science & Technology 2026',
+    logo: '/cif-logo.png',
+    logoAlt: 'Chitose International Forum logo',
+    href: 'https://arxiv.org/abs/2608.22968',
   },
 ] satisfies readonly Publication[]
